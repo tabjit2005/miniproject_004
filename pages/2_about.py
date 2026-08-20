@@ -2,10 +2,7 @@ import base64
 from pathlib import Path
 import streamlit as st
 
-st.set_page_config(page_title="Project Overview & Presentation", page_icon="📌", layout="wide")
-
-
-page_setup(
+st.set_page_config(
     page_title="ผู้พัฒนา | MiniProject",
     page_icon="🧑‍💻",
     hero_title="🧑‍💻 ผู้พัฒนาโปรเจกต์",
