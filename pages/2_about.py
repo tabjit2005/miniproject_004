@@ -2,8 +2,6 @@ import base64
 from pathlib import Path
 import streamlit as st
 
-from diamond_utils import page_setup
-
 page_setup(
     page_title="ผู้พัฒนา | MiniProject",
     page_icon="🧑‍💻",
