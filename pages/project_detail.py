@@ -6,7 +6,7 @@ import seaborn as sns
 
 st.set_page_config(page_title="Project Overview & Presentation", page_icon="📌", layout="wide")
 
-st.title("📌 สรุปรายละเอียดโปรเจกต์ & สคริปต์การนำเสนอ")
+st.title("📌 สรุปรายละเอียดโปรเจกต์")
 st.caption("Mini Project Machine Learning: Student Dropout Prediction")
 
 st.markdown("---")
